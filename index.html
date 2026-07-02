@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOMOREBI DINING | 和モダン創作ダイニング</title>
+  <meta name="description" content="KOMOREBI DININGは、落ち着いた和モダン空間で旬の創作料理を楽しめる架空のダイニングデモサイトです。飲食店向けホームページ制作実績のサンプルとしてご覧ください。">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KOMOREBI DINING | 和モダン創作ダイニング">
+  <meta property="og:description" content="上品で温かみのある和モダン創作ダイニングのデモホームページ。予約導線、メニュー、店舗情報、アクセスまで掲載。">
+  <meta property="og:site_name" content="KOMOREBI DINING">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="theme-color" content="#1f1b17">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- 実店舗向け: 店名、住所、営業時間、SNSリンクはこのHTML内の該当テキストを変更してください。 -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="KOMOREBI DINING トップへ">
+        <span class="brand-mark" aria-hidden="true">木</span>
+        <span>
+          <span class="brand-name">KOMOREBI DINING</span>
+          <span class="brand-sub">Japanese Modern Dining</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="メニューを開閉" aria-expanded="false" aria-controls="globalNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="global-nav" id="globalNav" aria-label="グローバルナビゲーション">
+        <a href="#concept">コンセプト</a>
+        <a href="#menu">メニュー</a>
+        <a href="#scenes">利用シーン</a>
+        <a href="#info">店舗情報</a>
+        <a href="#access">アクセス</a>
+        <button class="nav-reserve js-open-modal" type="button">予約</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="light-disc disc-one"></div>
+        <div class="light-disc disc-two"></div>
+        <div class="grain-panel"></div>
+      </div>
+      <div class="hero-inner">
+        <p class="eyebrow">和モダン創作ダイニング</p>
+        <h1 id="heroTitle">KOMOREBI DINING</h1>
+        <p class="hero-copy">木漏れ日のような穏やかな灯りの中で、旬の食材と丁寧な一皿を楽しむ夜。</p>
+        <div class="hero-actions" aria-label="主要アクション">
+          <button class="button button-primary js-open-modal" type="button">予約する</button>
+          <a class="button button-ghost" href="#menu">メニューを見る</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="本日のおすすめ">
+        <span class="card-label">Today</span>
+        <strong>季節野菜と炭火香る創作和食</strong>
+        <p>記念日にも、気軽な夕食にも合う上品なコースをご用意しています。</p>
+      </div>
+    </section>
+
+    <section class="section concept reveal" id="concept" aria-labelledby="conceptTitle">
+      <div class="section-inner two-column">
+        <div>
+          <p class="section-kicker">Concept</p>
+          <h2 id="conceptTitle">静けさと温かみがほどける、街角の和モダンダイニング。</h2>
+        </div>
+        <div class="section-text">
+          <p>KOMOREBI DININGは、旬の食材を活かした創作料理と、木の温もりを感じる空間を楽しむ架空の飲食店です。高級感はありながらも肩肘張らず、デートや記念日、友人との食事、観光後の夕食まで幅広いシーンに寄り添います。</p>
+          <p>このデモサイトは、実店舗の魅力を短時間で伝え、予約や問い合わせにつなげる構成を想定しています。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section reveal" id="menu" aria-labelledby="menuTitle">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="section-kicker">Menu</p>
+          <h2 id="menuTitle">おすすめメニュー</h2>
+          <p>実店舗向け: 料理名、説明、価格は各カード内のテキストを変更してください。</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="dish-placeholder dish-one" aria-label="料理画像差し替えエリア"></div>
+            <div class="menu-card-body">
+              <h3>炙り鯛と柚子香る前菜</h3>
+              <p>軽く炙った鯛に柚子の香りを添えた、はじまりにふさわしい一皿。</p>
+              <span class="price">¥1,280</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-placeholder dish-two" aria-label="料理画像差し替えエリア"></div>
+            <div class="menu-card-body">
+              <h3>季節野菜の炭火焼き</h3>
+              <p>旬の野菜を香ばしく焼き上げ、淡い味噌ソースで仕立てました。</p>
+              <span class="price">¥1,480</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-placeholder dish-three" aria-label="料理画像差し替えエリア"></div>
+            <div class="menu-card-body">
+              <h3>和牛ロースト 山椒ソース</h3>
+              <p>しっとり火入れした和牛に、香り高い山椒ソースを合わせています。</p>
+              <span class="price">¥2,680</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-placeholder dish-four" aria-label="料理画像差し替えエリア"></div>
+            <div class="menu-card-body">
+              <h3>だし香る土鍋ごはん</h3>
+              <p>出汁の旨みと具材の香りを閉じ込めた、締めに人気の土鍋ごはん。</p>
+              <span class="price">¥1,980</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-placeholder dish-five" aria-label="料理画像差し替えエリア"></div>
+            <div class="menu-card-body">
+              <h3>抹茶と黒糖のテリーヌ</h3>
+              <p>濃厚な抹茶の余韻と黒糖のやさしい甘みを楽しめるデザート。</p>
+              <span class="price">¥880</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-placeholder dish-six" aria-label="料理画像差し替えエリア"></div>
+            <div class="menu-card-body">
+              <h3>月替わりペアリング</h3>
+              <p>料理に合わせた日本酒、ワイン、ノンアルコールを月替わりで提案。</p>
+              <span class="price">¥1,200〜</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section scenes reveal" id="scenes" aria-labelledby="scenesTitle">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="section-kicker">Scenes</p>
+          <h2 id="scenesTitle">利用シーン</h2>
+        </div>
+        <div class="scene-grid">
+          <article class="scene-card">
+            <span>01</span>
+            <h3>デート</h3>
+            <p>落ち着いた照明と程よい距離感で、会話が自然に弾む席づくり。</p>
+          </article>
+          <article class="scene-card">
+            <span>02</span>
+            <h3>記念日</h3>
+            <p>特別な夜にふさわしいコースやメッセージプレートの案内も掲載可能。</p>
+          </article>
+          <article class="scene-card">
+            <span>03</span>
+            <h3>友人との食事</h3>
+            <p>少人数の集まりでも使いやすい、気取らない上質さを伝えます。</p>
+          </article>
+          <article class="scene-card">
+            <span>04</span>
+            <h3>観光後の夕食</h3>
+            <p>アクセス情報や多言語案内を追加すれば、観光客にも届きやすくなります。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section info-section reveal" id="info" aria-labelledby="infoTitle">
+      <div class="section-inner two-column">
+        <div>
+          <p class="section-kicker">Information</p>
+          <h2 id="infoTitle">店舗情報</h2>
+          <p class="muted">実在する住所・電話番号ではありません。公開時は店舗情報へ差し替えてください。</p>
+        </div>
+        <dl class="info-list">
+          <div>
+            <dt>営業時間</dt>
+            <dd>17:00〜23:00（L.O. 22:00）</dd>
+          </div>
+          <div>
+            <dt>定休日</dt>
+            <dd>水曜日</dd>
+          </div>
+          <div>
+            <dt>住所</dt>
+            <dd>架空県木漏市ひかり町1-2-3</dd>
+          </div>
+          <div>
+            <dt>電話番号</dt>
+            <dd>000-0000-0000</dd>
+          </div>
+          <div>
+            <dt>支払い方法</dt>
+            <dd>現金、クレジットカード、電子マネー</dd>
+          </div>
+          <div>
+            <dt>席数</dt>
+            <dd>36席（テーブル、カウンター、半個室）</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section access reveal" id="access" aria-labelledby="accessTitle">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="section-kicker">Access</p>
+          <h2 id="accessTitle">アクセス</h2>
+          <p>Google Mapの埋め込みコードを後から配置できる仮エリアです。</p>
+        </div>
+        <div class="map-placeholder" role="img" aria-label="Google Map埋め込み予定エリア">
+          <div>
+            <span>Google Map Embed Area</span>
+            <p>ここに店舗のGoogle Mapを埋め込めます</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reservation reveal" id="reservation" aria-labelledby="reservationTitle">
+      <div class="reservation-inner">
+        <p class="section-kicker">Reservation</p>
+        <h2 id="reservationTitle">大切な夜の席を。</h2>
+        <p>予約サイト、電話、LINE、Instagram DMなど、実店舗の運用に合わせた導線へ変更できます。</p>
+        <button class="button button-primary js-open-modal" type="button">予約・問い合わせ</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>KOMOREBI DINING</strong>
+        <p>和モダン創作ダイニング デモサイト</p>
+      </div>
+      <div class="footer-links" aria-label="SNSリンク">
+        <!-- 実店舗向け: SNSリンクはhrefを実際のURLに変更してください。 -->
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="LINE">LINE</a>
+      </div>
+    </div>
+    <small>&copy; 2026 KOMOREBI DINING. Demo website.</small>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="ページ上部へ戻る">↑</button>
+
+  <div class="modal" id="reservationModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="モーダルを閉じる" data-close-modal>×</button>
+      <p class="section-kicker">Booking</p>
+      <h2 id="modalTitle">予約リンク設定エリア</h2>
+      <p>ここに予約リンクを設定できます。</p>
+      <p class="modal-note">例: TableCheck、HotPepper、食べログ、Googleフォーム、LINE公式アカウントなど。</p>
+      <a class="button button-primary" href="#reservation" data-close-modal>閉じる</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
